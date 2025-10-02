@@ -1,0 +1,79 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(47, 88%,63%);
+}
+
+.contenedor{
+    width: 385px;
+    background-color: hsl(0, 0%, 100%);
+    /* margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px; */
+    margin: 100px auto;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 15px;
+    box-shadow: 8px 8px 0 0 rgb(0, 0, 0);
+}
+
+.logo{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.boton{
+    text-align: center;
+    font-weight: 900;
+    width: 84px;
+    font-size: 11px;
+    font-family: "Figtree", sans-serif;
+    background-color: hsl(47 88% 63%);
+    padding: 4px 0;
+    border-radius: 5px;
+    margin: 22px 0 10px;
+}
+
+.published{
+    font-size: 14px;
+    font-weight: 800px;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 800px;
+    margin: 20px 0;
+}
+
+.parrafo{
+    color: hsl(0, 0%, 42%);
+    font-size: 15px;
+    font-weight: 700px;
+    line-height: 23px;
+}
+
+.avatar{
+    margin-top: 20px;
+    position: relative;
+}
+
+.avatar img{
+    width: 35px;
+    margin-right: 10px;
+}
+
+.avatar span{
+    font-size: 14px;
+    font-weight: 9px;
+    position: absolute;
+
+
+}
+
+
+
+
